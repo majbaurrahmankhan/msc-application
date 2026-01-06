@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/msc-application/static/css/main.555fc56e.css",
+    "main.js": "/msc-application/static/js/main.a1acf351.js",
+    "static/js/453.bc5d7f05.chunk.js": "/msc-application/static/js/453.bc5d7f05.chunk.js",
+    "index.html": "/msc-application/index.html",
+    "main.555fc56e.css.map": "/msc-application/static/css/main.555fc56e.css.map",
+    "main.a1acf351.js.map": "/msc-application/static/js/main.a1acf351.js.map",
+    "453.bc5d7f05.chunk.js.map": "/msc-application/static/js/453.bc5d7f05.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.555fc56e.css",
+    "static/js/main.a1acf351.js"
+  ]
+}
